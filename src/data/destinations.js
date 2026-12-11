@@ -2,35 +2,43 @@
 // Automatically used as fallback when Supabase credentials are not yet configured,
 // and matches supabase/seed.sql verbatim for seamless migration.
 
+const BASE = import.meta.env.BASE_URL;
+
+// Prefix root-relative asset paths (e.g. '/images/x.jpg' from Supabase) with the deploy base
+export const withBase = (path) =>
+  typeof path === 'string' && path.startsWith('/') && !path.startsWith(BASE)
+    ? `${BASE}${path.slice(1)}`
+    : path;
+
 export const MEDIA = {
-  heroPanorama: '/images/hero-dalaguete-panorama.jpg',
-  osmenaPeak: '/images/osmena-peak.jpg',
-  osmenaPeak2: '/images/osmena-peak-2.jpg',
-  osmenaPeak3: '/images/osmena-peak-3.jpg',
-  osmenaPeak4: '/images/osmena-peak-4.jpg',
-  osmenaPeak5: '/images/osmena-peak-5.jpg',
-  beachPark: '/images/dalaguete-beach-park.jpg',
-  beachPark2: '/images/dalaguete-beach-park-2.jpg',
-  beachPark3: '/images/dalaguete-beach-park-3.jpg',
-  beachPark4: '/images/dalaguete-beach-park-4.jpg',
-  casayReserve: '/images/casay-coastal-reserve.jpg',
-  obongSpring: '/images/obong-spring.jpg',
-  obongSpring2: '/images/obong-spring-2.jpg',
-  obongSpring3: '/images/obong-spring-3.jpg',
-  obongSpring4: '/images/obong-spring-4.jpg',
-  obongCoastalPools: '/images/obong-coastal-pools.jpg',
-  sanGuillermo: '/images/san-guillermo-church.jpg',
-  heritagePlaza: '/images/heritage-town-plaza.jpg',
-  sanGuillermoAltar: '/images/san-guillermo-altar.jpg',
-  sanGuillermoBelfry: '/images/san-guillermo-belfry.jpg',
-  sanGuillermoNave: '/images/san-guillermo-nave.jpg',
-  kandungawPeak: '/images/kandungaw-peak.jpg',
-  kandungawPeak2: '/images/kandungaw-peak-2.jpg',
-  kandungawPeak3: '/images/kandungaw-peak-3.jpg',
-  kandungawPeak4: '/images/kandungaw-peak-4.jpg',
-  kandungawPeak5: '/images/kandungaw-peak-5.jpg',
-  mantalongonHighlands: '/images/mantalongon-highlands.jpg',
-  mountainRoad: '/images/dalaguete-mountain-road.jpg',
+  heroPanorama: `${BASE}images/hero-dalaguete-panorama.jpg`,
+  osmenaPeak: `${BASE}images/osmena-peak.jpg`,
+  osmenaPeak2: `${BASE}images/osmena-peak-2.jpg`,
+  osmenaPeak3: `${BASE}images/osmena-peak-3.jpg`,
+  osmenaPeak4: `${BASE}images/osmena-peak-4.jpg`,
+  osmenaPeak5: `${BASE}images/osmena-peak-5.jpg`,
+  beachPark: `${BASE}images/dalaguete-beach-park.jpg`,
+  beachPark2: `${BASE}images/dalaguete-beach-park-2.jpg`,
+  beachPark3: `${BASE}images/dalaguete-beach-park-3.jpg`,
+  beachPark4: `${BASE}images/dalaguete-beach-park-4.jpg`,
+  casayReserve: `${BASE}images/casay-coastal-reserve.jpg`,
+  obongSpring: `${BASE}images/obong-spring.jpg`,
+  obongSpring2: `${BASE}images/obong-spring-2.jpg`,
+  obongSpring3: `${BASE}images/obong-spring-3.jpg`,
+  obongSpring4: `${BASE}images/obong-spring-4.jpg`,
+  obongCoastalPools: `${BASE}images/obong-coastal-pools.jpg`,
+  sanGuillermo: `${BASE}images/san-guillermo-church.jpg`,
+  heritagePlaza: `${BASE}images/heritage-town-plaza.jpg`,
+  sanGuillermoAltar: `${BASE}images/san-guillermo-altar.jpg`,
+  sanGuillermoBelfry: `${BASE}images/san-guillermo-belfry.jpg`,
+  sanGuillermoNave: `${BASE}images/san-guillermo-nave.jpg`,
+  kandungawPeak: `${BASE}images/kandungaw-peak.jpg`,
+  kandungawPeak2: `${BASE}images/kandungaw-peak-2.jpg`,
+  kandungawPeak3: `${BASE}images/kandungaw-peak-3.jpg`,
+  kandungawPeak4: `${BASE}images/kandungaw-peak-4.jpg`,
+  kandungawPeak5: `${BASE}images/kandungaw-peak-5.jpg`,
+  mantalongonHighlands: `${BASE}images/mantalongon-highlands.jpg`,
+  mountainRoad: `${BASE}images/dalaguete-mountain-road.jpg`,
   sampleAvatar:
     'https://lh3.googleusercontent.com/aida/ALJJyrBvaBb-F4jNLqFPAB63GJzVX_i6cGhVyVUx-ZVjZv0RhDBF_wet5_ZapOykq6Bfbk9hKpzd6aEm2ESaKnMUWGfCa63Mgl2ChrZ6_aW5PTxeaW5iMMhVrZWGq-npzbny5rZ5WdlgJM9JJS2XLfVLpONHgvu3gG6_A9-CAZYpJ5VzWQGBhesdvK9X3t9oL5_wtXZHKHor_HfSokxkhSxNdKgrydxbSNbZdMv6NPArZmZoLVb4I7d_qd4vXA',
 };

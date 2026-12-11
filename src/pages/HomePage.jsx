@@ -64,7 +64,7 @@ export default function HomePage() {
             style={{ transform: videoTransform }}
             className="absolute inset-0 w-full h-full object-cover object-center will-change-transform"
           >
-            <source src="/videos/home-hero.mp4" type="video/mp4" />
+            <source src={`${import.meta.env.BASE_URL}videos/home-hero.mp4`} type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-gradient-to-r from-forest-green/85 via-forest-green/60 to-forest-green/25" />
 

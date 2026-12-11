@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
-import { DESTINATIONS, MEDIA } from '../data/destinations';
+import { DESTINATIONS, MEDIA, withBase } from '../data/destinations';
 import { TRANSLATIONS } from '../data/translations';
 import { isSupabaseConfigured, supabase } from '../lib/supabase';
 
@@ -180,9 +180,10 @@ export function AppProvider({ children }) {
         setDestinations(
           destData.map((d) => ({
             ...d,
+            image_url: withBase(d.image_url),
             highlights: Array.isArray(d.highlights) && d.highlights.length ? d.highlights : DESTINATIONS[0].highlights,
             things_to_do: Array.isArray(d.things_to_do) && d.things_to_do.length ? d.things_to_do : DESTINATIONS[0].things_to_do,
-            gallery: Array.isArray(d.gallery) && d.gallery.length ? d.gallery : [d.image_url],
+            gallery: (Array.isArray(d.gallery) && d.gallery.length ? d.gallery : [d.image_url]).map(withBase),
           }))
         );
       }
