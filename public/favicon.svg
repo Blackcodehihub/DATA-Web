@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <clipPath id="fav-clip">
+      <circle cx="60" cy="60" r="52" />
+    </clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#123B32" />
+  <circle cx="60" cy="60" r="53" fill="#123B32" stroke="#FFFFFF" stroke-width="4.5" />
+  <g clip-path="url(#fav-clip)">
+    <g fill="#D99B54">
+      <polygon points="60,54 32,12 40,10" />
+      <polygon points="60,54 14,26 20,20" />
+      <polygon points="60,54 6,46 8,38" />
+      <polygon points="60,54 88,12 80,10" />
+      <polygon points="60,54 106,26 100,20" />
+      <polygon points="60,54 114,46 112,38" />
+      <circle cx="71" cy="52" r="17" />
+    </g>
+    <path d="M60 12 L62.6 20.4 L71 23 L62.6 25.6 L60 34 L57.4 25.6 L49 23 L57.4 20.4 Z" fill="#FFFFFF" />
+    <path d="M4 82 L44 43 L68 67 L84 52 L116 82 Z" fill="#123B32" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M4 79 C26 70, 48 88, 72 79 C92 72, 104 77, 118 82 L118 118 L4 118 Z" fill="#24745C" stroke="#FFFFFF" stroke-width="4.5" />
+    <path d="M4 92 C28 84, 52 101, 76 92 C94 86, 106 90, 118 95" fill="none" stroke="#E7F0E9" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#FFFFFF" stroke-width="4.5" />
+</svg>
